@@ -2,6 +2,7 @@
 
 [READMEに戻る](../README.md)
 
+## 使用技術
 
 | 領域 | 技術 | 用途 |
 |---|---|---|
@@ -22,7 +23,7 @@
 
 画面はReactやVueを使わず、JavaScriptでDOMを操作しています。モバイル版はハイブリッド方式で、SwiftUIやKotlinによる全面的な画面実装ではありません。
 
-### 共通処理とOS固有処理の分離
+## 共通処理とOS固有処理の分離
 
 ```mermaid
 flowchart TD
