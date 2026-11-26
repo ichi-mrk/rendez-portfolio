@@ -102,4 +102,4 @@ Androidエミュレーターで、保存成功の直後にプロセスを終了�
 - [検証結果とロードマップ](docs/development.md)：試験内容、確認できていない範囲、公開計画
 - [Issues](https://github.com/ichi-mrk/rendez-portfolio/issues)：公開資料への質問・誤記の報告・改善提案
 
-資料の修正提案はPull Requestでも受け付けています。公開の場には、実際の人物の記録、バックアップ、パスワード、復旧コードを投稿しないでください。
+資料の修正提案はPull Requestでも受け付けています。IssueやPull Requestには、個人情報やバックアップファイル、パスワード、復旧コードを記載・添付しないでください。
